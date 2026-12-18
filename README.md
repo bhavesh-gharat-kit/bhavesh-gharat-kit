@@ -12,6 +12,8 @@ Google Cybersecurity Professional Certificate.
 
 ## Featured
 
+[ubuntu-vps-hardening](https://github.com/bhavesh-gharat-kit/ubuntu-vps-hardening): hardening baseline, incident runbook and IOC hunt scripts from a real 5-server incident.
+
 [Razorpay Recover](https://github.com/bhavesh-gharat-kit/razorpay-recover): AI-assisted payment recovery agent.
 
 [InviteFlow](https://github.com/bhavesh-gharat-kit/inviteflow): bulk email and RSVP platform.
